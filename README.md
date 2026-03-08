@@ -1,50 +1,94 @@
-# Welcome to your Expo app 👋
+# Homio App 🏠
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Homio is a modern mobile platform built with **Expo & React Native** designed for on-demand home services. Connecting users with trusted professionals — from plumbers and electricians to house cleaners, AC technicians, and more — Homio brings a seamless and elegant user experience to the service economy in Indonesia!
 
-## Get started
+![Homio Banner](https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=1200&q=80) 
 
-1. Install dependencies
+---
 
-   ```bash
-   npm install
-   ```
+## ✨ Features
 
-2. Start the app
+- **Beautiful Floating Navigation:** A custom-built animated tab bar utilizing `react-native-reanimated` with spring physics and scale transitions.
+- **Dynamic Theming:** Seamless support for Light and Dark modes (`useColorScheme`), with an exquisite curated color palette.
+- **Micro-Animations:** Fluid layout and enter animations across components using `react-native-reanimated`.
+- **Skeleton Loaders:** Engaging shimmer-effect loaders for robust data-fetching transitions.
+- **Rich Interface:** Professionally designed UI leveraging `expo-image` for high-performance image caching and `Feather` vector icons.
+- **Mock Service API Setup:** Fully-featured mock services (`getProviders`, `searchProviders`, `getBookings`, etc.) to get you started smoothly before integrating a real backend.
 
-   ```bash
-   npx expo start
-   ```
+---
 
-In the output, you'll find options to open the app in a
+## 🛠️ Tech Stack
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+Homio is built with some of the best modern mobile tools available in the ecosystem:
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+- **Library & Framwork:** React Native / Expo Router (Expo SDK ~54)
+- **Language:** TypeScript 
+- **Navigation:** Expo Router (File-based routing)
+- **Animations:** React Native Reanimated (v4)
+- **Styling:** Custom Vanilla styles with dynamic theme hooks/constants (Strictly typed theme configs instead of unmaintainable stylesheets)
+- **Icons & Assets:** `@expo/vector-icons`, Expo Fonts (`Plus Jakarta Sans`), and Expo Image
 
-## Get a fresh project
+---
 
-When you're ready, run:
+## 🚀 Getting Started
 
+To get the app running locally on your machine, follow these easy steps:
+
+### 1. Prerequisites
+Ensure you have the following installed:
+- [Node.js](https://nodejs.org/) (Use an LTS version)
+- [npm](https://www.npmjs.com/) or [Yarn](https://yarnpkg.com/)
+- Expo Go app on your physical iOS/Android device, or an iOS Simulator/Android Emulator configured on your computer.
+
+### 2. Installation
+Clone the repository, then install dependencies:
 ```bash
-npm run reset-project
+# Clone repository
+git clone https://your-repo-link.com/homio.git
+
+# Navigate to directory
+cd homio
+
+# Install packages
+npm install
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+### 3. Running the App
+Start the Expo development server:
+```bash
+npx expo start
+```
+- **To test on a physical device:** Open the Expo Go app and scan the generated QR code in your terminal.
+- **To test on an emulator:** Press `i` to open iOS simulator or `a` to open Android emulator.
 
-## Learn more
+---
 
-To learn more about developing your project with Expo, look at the following resources:
+## 📂 Project Structure
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+```bash
+Homio/
+├── app/                  # Expo Router file-based navigation screens
+│   ├── (tabs)/           # Main tab screens (Home, Explore, Orders, Chat, Profile)
+│   ├── _layout.tsx       # Root layout configuration
+│   └── login.tsx         # Authentication screen
+├── components/           # Reusable UI components
+│   ├── ui/               # Lower-level design system (Buttons, Inputs, Skeletons)
+│   └── ...               # Domain specific components (ProviderCard, PromoCard)
+├── constants/            # Theme, Colors, Typography, and Layout variables
+├── hooks/                # Custom React Hooks (e.g. useColorScheme)
+├── services/             # Mock API interfaces and types definitions
+└── assets/               # Local fonts, splash screens, and icons
+```
 
-## Join the community
+---
 
-Join our community of developers creating universal apps.
+## 🎨 Design System
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Homio uses a strict and modern design system based on `Plus Jakarta Sans` typography. Components fetch colors derived from the `Colors` object residing in `constants/theme.ts`.
+
+---
+
+<div align="center">
+  <br />
+  <p>Built with ❤️ using Expo & React Native Reanimated</p>
+</div>
